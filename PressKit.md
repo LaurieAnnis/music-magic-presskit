@@ -35,11 +35,11 @@ Most rhythm games are built around an instrument and a fixed track list. Music M
 
 Put on your favourite song, on a speaker or any streaming service. While the song starts, a field of soft, glowing motes hangs still around you, listening. As the headset's microphone finds the tempo, the motes begin to swirl, then lock onto the beat and pulse with it. From that moment, your hands are instruments of spectacle.
 
-Each gesture is a place to put a spell. Push forward to throw a fireball that blooms far away. Slam down and send rings of light rolling out across the floor to the horizon. Lift your hands and bubbles rise into a dome over your head. Sweep sideways and a rainbow arcs around you. Clap and lightning strikes all around the room. Each hand has its own set of places, so left and right can cast different spells, and you can swap spells mid-song from a menu on your wrist.
+Each gesture is a place to put a spell. Push forward to throw a fireball that blooms far away. Slam down and send rings of light rolling out across the floor to the horizon. Lift your hands and bubbles rise into a dome over your head. Sweep sideways and a rainbow arcs around you. Clap and lightning strikes all around the room. Each hand casts its own spells, and you can swap them mid-song from a menu on your wrist.
 
 The music decides *when*, and you decide *what*. Every cast is quietly re-timed to the nearest musical moment, so a late gesture lands on the next beat instead of off it. Repeat a gesture and the spell builds into a crescendo, growing larger and further out with every cast.
 
-Effects are designed for VR first. Your hands stay calm and the spectacle happens out in the world: the storm grows outward, huge and all around you, while you stand at its centre. Play in your own room with passthrough, or switch to full immersion under a slowly shifting nebula sky.
+Effects are designed for VR first. You stand at the eye of a titanic storm, and effects grow larger and brighter the further they travel, wrapping around you out to the horizon and below ground. Play in your own room with passthrough, or switch to full immersion under a slowly shifting nebula sky.
 
 ## Key features
 
@@ -48,7 +48,7 @@ Effects are designed for VR first. Your hands stay calm and the spectacle happen
 - **33 spells across fire, lightning, garden, neon, light and colour, fantasy, stars and sky, and water.** Fireworks, Aurora, Galaxy Floor, Kaleidoscope, Storm, Petals, Starfall and more.
 - **Five gestures, nine places.** Push, slam, lift and sweep on each hand, plus a two-handed clap. Put any suitable spell on any place.
 - **Crescendos.** Repeat a gesture and the spell builds, from a gentle ripple to a world-scale finale.
-- **Eye of the storm.** Effects grow bigger and brighter the further they travel from you, so the spectacle surrounds you without glaring in your eyes.
+- **Eye of the storm.** Effects grow larger and brighter the further they travel, wrapping around you out to the horizon and below ground, without glaring in your eyes.
 - **A world that listens.** An ambient field of light breathes with the music's loudness, swirls while it searches for the beat and pulses once it locks on.
 - **Mixed reality or full immersion.** Cast in your own living room, or under a nebula sky.
 - **Hands first.** Built for hand tracking, with Touch controller support.
