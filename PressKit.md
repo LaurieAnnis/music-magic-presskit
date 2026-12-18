@@ -15,9 +15,11 @@
 | Modes | Mixed reality (passthrough) by default; optional full immersion under a nebula sky |
 | Music | Your own music. The headset's microphone listens to whatever is playing in the room and finds the tempo; tap tempo is always available as a fallback |
 | Spells | 33 spells, cast with five gestures: push, slam, lift, sweep and clap |
-| Release date | To be announced |
+| Release date | Target: Q4 2027 |
 | Price | To be announced |
-| Status | In development |
+| Status | Alpha, playable on Meta Quest 3 |
+| Gameplay video | https://youtu.be/zH4RGD8a5H0 |
+| Pitch deck | https://laurieannis.github.io/music-magic-presskit/deck.html |
 | Website | _to be added_ |
 | Press contact | _to be added_ |
 
