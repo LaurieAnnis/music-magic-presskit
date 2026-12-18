@@ -68,12 +68,13 @@ li{margin-bottom:.6cqw}
 .chk.todo li::before{border-color:var(--soft)}
 .road{flex:1;display:flex;flex-direction:column;gap:.9cqw;position:relative}
 .months,.row{display:grid;grid-template-columns:22cqw minmax(0,1fr);align-items:center}
-.months div:last-child{display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}
+.months div:last-child{display:grid;grid-template-columns:repeat(13,minmax(0,1fr))}
 .months span{font-size:1.25cqw;color:var(--soft);border-left:1px solid var(--line);padding-left:.5cqw}
 .row>span{font-size:1.6cqw;color:var(--ink);font-weight:600;padding-right:1.4cqw;line-height:1.2}
 .row>span small{display:block;font-weight:400;color:var(--soft);font-size:1.2cqw}
-.track{position:relative;height:3.4cqw;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),var(--line) calc(10% - 1px) 10%)}
+.track{position:relative;height:3.4cqw;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/13 - 1px),var(--line) calc(100%/13 - 1px) calc(100%/13))}
 .bar{position:absolute;top:.4cqw;bottom:.4cqw;border-radius:.6cqw;font-size:1.15cqw;color:#120b1c;font-weight:700;display:flex;align-items:center;padding-left:.7cqw;white-space:nowrap}
+.bar.wip{padding-left:1.6cqw}
 .bar.done{background:var(--done)}.bar.wip{background:var(--acc)}.bar.todo{background:transparent;border:.2cqw solid var(--soft);color:var(--soft)}
 .today{position:absolute;top:0;bottom:0;width:0;border-left:.25cqw dashed var(--ink)}
 .today b{position:absolute;top:-2.4cqw;left:-2.4cqw;font-size:1.15cqw;color:var(--ink);white-space:nowrap}
@@ -102,7 +103,7 @@ li{margin-bottom:.6cqw}
     <div class="kick">Unreality3D · Pitch deck and roadmap</div>
     <h1>Music Magic</h1>
     <p class="lead">Cast enormous, beat-synced spells around you with your bare hands, in time to the music you already love.</p>
-    <p class="meta"><span>Platform</span> Meta Quest 3, standalone<br><span>Genre</span> Mixed reality music spellcasting<br><span>Status</span> Playable on Quest 3, in playtest polish<br><span>Date</span> December 2026</p>
+    <p class="meta"><span>Platform</span> Meta Quest 3, standalone<br><span>Genre</span> Mixed reality music spellcasting<br><span>Status</span> Playable on Quest 3, in playtest polish<br><span>Target launch</span> Q4 2027<br><span>Date</span> December 2026</p>
   </div>
   <div class="pic" role="img" aria-label="Neon Stack spell"></div>
 </section>
@@ -279,18 +280,18 @@ li{margin-bottom:.6cqw}
 const spells=['FlameColumns','EmberDome','Fireball','LavaSpiral','Conflagration','Storm','Bolt','Quake','Petals','SnowComet','Butterflies','Kaleidoscope','Charms','NeonDarts','NeonStack','NeonSnap','LightColumns','LightSpiral','LightRays','HulaHoops','Sparkle','Rainbow','Fairies','GalaxyFloor','Starfall','SpaceWarp','Ribbons','Fireworks','Rain','Bubbles','BubbleBlast','Aurora','Snowfall'];
 document.getElementById('thumbs').innerHTML=spells.map(f=>`<img src="images/spells/${f}.jpg" alt="${f==='Ribbons'?'Comets':f.replace(/([a-z])([A-Z])/g,'$1 $2')}">`).join('');
 
-const months=['Nov 2026','Dec','Jan 2027','Feb','Mar','Apr','May','Jun','Jul','Aug'];
+const months=['Nov 2026','Dec','Jan 2027','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'];
 const rows=[
  ['Core systems','Beat clock, mic tempo, gestures',0.45,0.65,'done',''],
  ['Spell catalogue','33 spells, wrist menu, swap',0.65,1.4,'done','Done'],
  ['Playtest polish','Tuning, density, headset checks',1.4,3,'wip','Now'],
- ['Player experience','Onboarding, settings, saves, sound',3,5,'todo','Feb–Mar'],
- ['Performance and store requirements','Profiling, Meta checks',5,6,'todo','Apr'],
- ['Closed beta','Meta release channels',6,8,'todo','May–Jun'],
- ['Launch','Meta Horizon Store',8,9,'todo','Jul 2027'],
- ['Post-launch content','New spells, song-file mode',9,10,'todo','Aug+']
+ ['Player experience','Onboarding, settings, saves, sound',3,6,'todo','Feb–Apr'],
+ ['Performance and store requirements','Profiling, Meta checks',6,8,'todo','May–Jun'],
+ ['Closed beta','Meta release channels',8,11,'todo','Jul–Sep'],
+ ['Launch','Meta Horizon Store, Q4 2027',11,12,'todo','Oct'],
+ ['Post-launch content','New spells, song-file mode',12,13,'todo','Nov+']
 ];
-const pct=x=>x*10+'%';
+const pct=x=>x*100/13+'%';
 document.getElementById('road').innerHTML=
  `<div class="months"><div></div><div>${months.map(m=>`<span>${m}</span>`).join('')}</div></div>`+
  rows.map(([t,s,a,b,c,l])=>`<div class="row"><span>${t}<small>${s}</small></span><div class="track"><div class="bar ${c}" style="left:${pct(a)};width:calc(${pct(b-a)} - 2px)">${l}</div></div></div>`).join('')+
