@@ -14,7 +14,7 @@
 | Input | Hand tracking first; Touch controllers supported |
 | Modes | Mixed reality (passthrough) by default; optional full immersion under a nebula sky |
 | Music | Your own music. The headset's microphone listens to whatever is playing in the room and finds the tempo; tap tempo is always available as a fallback |
-| Spells | 33 spells, cast with five gestures: push, slam, lift, sweep and clap |
+| Spells | 36 spells, cast with five gestures: push, slam, lift, sweep and clap |
 | Release date | Target: Q4 2027 |
 | Price | To be announced |
 | Status | Alpha, playable on Meta Quest 3 |
@@ -47,7 +47,7 @@ Effects are designed for VR first. You stand at the eye of a titanic storm, and 
 
 - **Your music, any source.** The headset listens through its microphone, so it works with whatever you play in the room. Tap tempo is always there as a fallback.
 - **No beat is ever missed.** Every cast is re-timed to the music, so every gesture lands.
-- **33 spells across fire, lightning, garden, neon, light and colour, fantasy, stars and sky, and water.** Fireworks, Aurora, Galaxy Floor, Kaleidoscope, Storm, Petals, Starfall and more.
+- **36 spells across fire, lightning, garden, neon, light and colour, fantasy, stars and sky, and water.** Fireworks, Aurora, Constellations, Disco, Galaxy Floor, Kaleidoscope, Storm, Petals and more.
 - **Five gestures, nine places.** Push, slam, lift and sweep on each hand, plus a two-handed clap. Put any suitable spell on any place.
 - **Crescendos.** Repeat a gesture and the spell builds, from a gentle ripple to a world-scale finale.
 - **Eye of the storm.** Effects grow larger and brighter the further they travel, wrapping around you out to the horizon and below ground, without glaring in your eyes.
@@ -64,8 +64,8 @@ Effects are designed for VR first. You stand at the eye of a titanic storm, and 
 | Lightning | Storm, Bolt |
 | Earth and garden | Quake, Petals, Snow Comet, Butterflies |
 | Neon | Kaleidoscope, Charms, Neon Darts, Neon Stack, Neon Snap |
-| Light and colour | Light Columns, Light Spiral, Light Rays, Hula Hoops |
-| Fantasy | Sparkle, Rainbow, Fairies |
+| Light and colour | Light Columns, Light Spiral, Light Rays, Hula Hoops, Disco |
+| Fantasy | Mist, Sparkle, Constellations, Rainbow, Fairies |
 | Stars and sky | Galaxy Floor, Starfall, Space Warp, Comets, Fireworks |
 | Water | Rain, Bubbles, Bubble Blast, Aurora, Snowfall |
 
