@@ -20,8 +20,8 @@
 | Status | Alpha, playable on Meta Quest 3 |
 | Gameplay video | https://youtu.be/zH4RGD8a5H0 |
 | Pitch deck | https://laurieannis.github.io/music-magic-presskit/deck.html |
-| Website | _to be added_ |
-| Press contact | _to be added_ |
+| Website | https://unreality3d.com |
+| Press contact | admin@unreality3d.com |
 
 ## One-line description
 
@@ -85,12 +85,13 @@ All images in `images/` are captured from the game in development (full immersio
 
 ## About Unreality3D
 
-Unreality3D is a 3D games and interactive development company. Music Magic is its upcoming title for Meta Quest 3.
+Unreality3D LLC is a 3D games and interactive development company, founded in 2019 and based in Mesa, Arizona, USA. Music Magic is its upcoming title for Meta Quest 3.
 
-_Founding year, location and team details to be added._
+- Website: https://unreality3d.com
+- Contact: admin@unreality3d.com
 
 ## Credits
 
 - Game design, art and development: Unreality3D
 
-*Music Magic is in development. Features and visuals are subject to change. Meta Quest is a trademark of Meta Platforms, Inc.*
+*Music Magic is in development. Features and visuals are subject to change. Meta Quest is a trademark of Meta Platforms, Inc. © Unreality3D LLC.*
