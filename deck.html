@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Music Magic pitch deck</title>
+<meta name="claude:search" content="Pitch deck and roadmap for Music Magic, a mixed reality music spellcasting game for Meta Quest 3 by Unreality3D. Covers the concept, how it plays, what sets it apart, the tech, development status, completed and remaining work, a dated roadmap and risks. Dark widescreen slides with glowing effect imagery.">
+<meta name="description" content="Pitch deck and development roadmap for Music Magic, a mixed reality music spellcasting game for Meta Quest 3 by Unreality3D.">
+<meta property="og:title" content="Music Magic pitch deck and roadmap">
+<meta property="og:description" content="Concept, development status, completed and remaining work, and the roadmap to launch on Meta Quest 3.">
+<meta property="og:image" content="https://laurieannis.github.io/music-magic-presskit/images/hero_mosaic.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0712;--slide:#120b1c;--band:#1d1230;--teal:#0f3a40;--ink:#f4eef9;--soft:#c9bdd8;--acc:#ff8fb8;--done:#5fe3c0;--line:#3a2a52}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:14px max(4vw,16px);border-bottom:1px solid var(--line)}
+.top b{font-family:Syne,sans-serif;margin-right:auto}
+.top a{color:var(--soft);font-weight:600;text-decoration:none;padding:10px 0}
+.top a:hover,.top a:focus-visible{color:var(--acc)}
+main{padding:clamp(12px,3vw,40px) max(3vw,12px);display:grid;gap:clamp(14px,2.5vw,32px);justify-items:center}
+.s{width:min(100%,1400px);aspect-ratio:16/9;background:var(--slide);border-radius:10px;overflow:hidden;position:relative;container-type:inline-size;display:flex;flex-direction:column;padding:5cqw 6cqw 4cqw}
+.s h1,.s h2{font-family:Syne,Manrope,sans-serif;line-height:1.02;margin:0}
+.s h1{font-size:8.5cqw;font-weight:800}
+.s h2{font-size:4.2cqw;font-weight:800;margin-bottom:2.6cqw}
+.s p,.s li{font-size:1.75cqw;line-height:1.45;color:var(--soft);margin:0}
+.s strong{color:var(--ink)}
+.kick{font-size:1.5cqw;font-weight:700;color:var(--acc);margin-bottom:1.4cqw}
+.num{position:absolute;right:3cqw;bottom:2.2cqw;font-size:1.2cqw;color:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:2.6cqw;flex:1}
+.card{background:var(--band);border-radius:1cqw;padding:2.2cqw}
+.card p{font-size:1.95cqw}
+.card h3{font-family:Syne,sans-serif;font-size:2.3cqw;margin:0 0 .9cqw;color:var(--ink);line-height:1.1}
+ul{margin:0;padding-left:1.6cqw}
+li{margin-bottom:.6cqw}
+.cover{padding:0;flex-direction:row}
+.cover .txt{flex:0 0 44%;padding:6cqw 4cqw 5cqw 6cqw;display:flex;flex-direction:column;justify-content:center}
+.cover .pic{flex:1;background:url(images/shot_NeonStack.jpg) center/cover}
+.cover h1{font-size:6.6cqw}
+.cover .lead{font-size:2.2cqw;color:var(--soft);margin:2cqw 0 3cqw;line-height:1.35}
+.cover .meta{font-size:1.5cqw;color:var(--ink);line-height:1.7}
+.cover .meta span{color:var(--acc);font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4cqw;margin-bottom:2.4cqw}
+.steps div{border:1px solid var(--line);border-radius:1cqw;padding:1.6cqw}
+.steps b{display:block;font-family:Syne,sans-serif;color:var(--acc);font-size:2.2cqw;margin-bottom:.4cqw}
+.steps span{font-size:1.5cqw;color:var(--soft);line-height:1.4;display:block}
+.gest{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.4cqw;flex:1}
+.gest figure{margin:0;position:relative;border-radius:1cqw;overflow:hidden}
+.gest img{width:100%;height:100%;object-fit:cover}
+.gest figcaption{position:absolute;left:0;right:0;bottom:0;padding:1cqw;background:linear-gradient(transparent,rgba(8,4,14,.92));font-size:1.4cqw;color:var(--soft)}
+.gest figcaption b{display:block;color:var(--ink);font-size:1.9cqw;font-family:Syne,sans-serif}
+.thumbs{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:.6cqw}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:.5cqw}
+.pipe{display:flex;align-items:stretch;gap:1cqw;margin:1cqw 0 2.6cqw}
+.pipe div{flex:1;background:var(--band);border-radius:1cqw;padding:1.3cqw;font-size:1.45cqw;color:var(--soft);line-height:1.35}
+.pipe div b{display:block;color:var(--ink);font-size:1.7cqw;margin-bottom:.3cqw}
+.pipe i{align-self:center;color:var(--acc);font-style:normal;font-size:2.4cqw}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2cqw;margin-bottom:3cqw}
+.stats div{border-top:.3cqw solid var(--acc);padding-top:1.2cqw}
+.stats b{display:block;font-family:Syne,sans-serif;font-size:5.4cqw;line-height:1;color:var(--ink)}
+.stats span{font-size:1.5cqw;color:var(--soft)}
+.chk li{list-style:none;position:relative;padding-left:2.6cqw;font-size:2cqw;margin-bottom:1.3cqw}
+.chk li::before{content:"";position:absolute;left:0;top:.7cqw;width:1.3cqw;height:1.3cqw;border-radius:50%;border:.25cqw solid var(--done)}
+.chk.done li::before{background:var(--done)}
+.chk.wip li::before{border-color:var(--acc);background:linear-gradient(90deg,var(--acc) 50%,transparent 50%)}
+.chk.todo li::before{border-color:var(--soft)}
+.road{flex:1;display:flex;flex-direction:column;gap:.9cqw;position:relative}
+.months,.row{display:grid;grid-template-columns:22cqw minmax(0,1fr);align-items:center}
+.months div:last-child{display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}
+.months span{font-size:1.25cqw;color:var(--soft);border-left:1px solid var(--line);padding-left:.5cqw}
+.row>span{font-size:1.6cqw;color:var(--ink);font-weight:600;padding-right:1.4cqw;line-height:1.2}
+.row>span small{display:block;font-weight:400;color:var(--soft);font-size:1.2cqw}
+.track{position:relative;height:3.4cqw;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),var(--line) calc(10% - 1px) 10%)}
+.bar{position:absolute;top:.4cqw;bottom:.4cqw;border-radius:.6cqw;font-size:1.15cqw;color:#120b1c;font-weight:700;display:flex;align-items:center;padding-left:.7cqw;white-space:nowrap}
+.bar.done{background:var(--done)}.bar.wip{background:var(--acc)}.bar.todo{background:transparent;border:.2cqw solid var(--soft);color:var(--soft)}
+.today{position:absolute;top:0;bottom:0;width:0;border-left:.25cqw dashed var(--ink)}
+.today b{position:absolute;top:-2.4cqw;left:-2.4cqw;font-size:1.15cqw;color:var(--ink);white-space:nowrap}
+.legend{display:flex;gap:2.4cqw;font-size:1.3cqw;color:var(--soft);margin-top:1.4cqw}
+.legend i{display:inline-block;width:1.1cqw;height:1.1cqw;border-radius:.3cqw;margin-right:.5cqw;vertical-align:-.1cqw}
+.risk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2.4cqw 2.4cqw;margin-top:1cqw}
+.risk b{font-size:2.2cqw;font-family:Syne,sans-serif;line-height:1.15;color:var(--ink)}
+.risk span{font-size:2cqw;color:var(--soft);line-height:1.4}
+.close{background:var(--teal);justify-content:center}
+.close a{color:var(--acc)}
+@media print{
+ @page{size:1600px 900px;margin:0}
+ body{background:var(--slide)}
+ .top{display:none}
+ main{padding:0;gap:0}
+ .s{width:1600px;height:900px;border-radius:0;break-after:page}
+}
+</style>
+</head>
+<body>
+<div class="top"><b>Music Magic</b><a href="index.html">Press kit</a><a href="music-magic-pitch-deck.pdf">Download PDF</a></div>
+<main>
+
+<section class="s cover">
+  <div class="txt">
+    <div class="kick">Unreality3D · Pitch deck and roadmap</div>
+    <h1>Music Magic</h1>
+    <p class="lead">Cast enormous, beat-synced spells around you with your bare hands, in time to the music you already love.</p>
+    <p class="meta"><span>Platform</span> Meta Quest 3, standalone<br><span>Genre</span> Mixed reality music spellcasting<br><span>Status</span> Playable on Quest 3, in playtest polish<br><span>Date</span> December 2026</p>
+  </div>
+  <div class="pic" role="img" aria-label="Neon Stack spell"></div>
+</section>
+
+<section class="s">
+  <div class="kick">The vision</div>
+  <h2>Pure sensory joy, to your own playlist</h2>
+  <div class="cols">
+    <div class="card"><h3>Your music</h3><p>Rhythm games are built around an instrument and a fixed track list. Music Magic is built around the player: the headset's microphone listens to any song in the room and finds the beat.</p></div>
+    <div class="card"><h3>No wrong moves</h3><p>No score, no failure, no competition. The music decides <strong>when</strong>; the player decides <strong>what</strong>. Every cast is re-timed to the nearest beat, so every gesture lands.</p></div>
+    <div class="card"><h3>Be the hero</h3><p>Epic, all-around spectacle in your own living room. You stand at the eye of a titanic storm that you conduct with your hands.</p></div>
+  </div>
+  <div class="num">2</div>
+</section>
+
+<section class="s">
+  <div class="kick">How it plays</div>
+  <h2>Play a song. Find the beat. Cast.</h2>
+  <div class="steps">
+    <div><b>Play</b><span>Any song, from a speaker or any streaming service.</span></div>
+    <div><b>Listen</b><span>Glowing motes swirl while the headset searches for the tempo.</span></div>
+    <div><b>Lock</b><span>The motes pulse on the beat and casting comes alive.</span></div>
+    <div><b>Cast</b><span>Repeat a gesture to build a crescendo.</span></div>
+  </div>
+  <div class="gest">
+    <figure><img src="images/spells/Fireball.jpg" alt=""><figcaption><b>Push</b>Fireball</figcaption></figure>
+    <figure><img src="images/spells/Quake.jpg" alt=""><figcaption><b>Slam</b>Quake</figcaption></figure>
+    <figure><img src="images/spells/Bubbles.jpg" alt=""><figcaption><b>Lift</b>Bubbles</figcaption></figure>
+    <figure><img src="images/spells/Rainbow.jpg" alt=""><figcaption><b>Sweep</b>Rainbow</figcaption></figure>
+    <figure><img src="images/spells/Storm.jpg" alt=""><figcaption><b>Clap</b>Storm</figcaption></figure>
+  </div>
+  <div class="num">3</div>
+</section>
+
+<section class="s">
+  <div class="kick">What makes it stand out</div>
+  <h2>Designed for VR first</h2>
+  <div class="cols" style="--n:2">
+    <div class="card"><h3>Eye of the storm</h3><p>In most games the biggest effects burst at the caster. In a headset that glare hides everything behind it. Music Magic reverses this: effects grow larger and brighter the further they travel, wrapping around you out to the horizon and below ground.</p></div>
+    <div class="card"><h3>Crescendos</h3><p>Repeating a gesture builds a spell from a gentle ripple to a world-scale finale.</p></div>
+    <div class="card"><h3>Your loadout, live</h3><p>Each hand casts its own spells: four gestures per hand plus a shared clap, nine places in all. Swap spells mid-song from a menu on the wrist.</p></div>
+    <div class="card"><h3>Hands first, any room</h3><p>Hand tracking first, controllers supported. Mixed reality passthrough by default, or full immersion under a nebula sky.</p></div>
+  </div>
+  <div class="num">4</div>
+</section>
+
+<section class="s">
+  <div class="kick">Content</div>
+  <h2>33 spells across eight themes</h2>
+  <p style="margin-bottom:2cqw">Fire, lightning, earth and garden, neon, light and colour, fantasy, stars and sky, water. Every spell is a reusable <strong>shape</strong> (ripple, helix, dome, galaxy, burst…) plus a <strong>material</strong> (flames, petals, neon, bubbles…), so the catalogue grows quickly.</p>
+  <div class="thumbs" id="thumbs"></div>
+  <div class="num">5</div>
+</section>
+
+<section class="s">
+  <div class="kick">Technology</div>
+  <h2>Built in Unity 6 for standalone Quest 3</h2>
+  <div class="pipe">
+    <div><b>Mic listener</b>Onset detection and tempo tracking on the headset</div><i>→</i>
+    <div><b>Beat clock</b>Runs on the audio clock for sample-accurate timing</div><i>→</i>
+    <div><b>Gestures</b>Hand pose and motion, or controller swings</div><i>→</i>
+    <div><b>Cast quantizer</b>Re-times each cast to the next beat</div><i>→</i>
+    <div><b>Spell system</b>Pooled, layered effects with crescendos</div>
+  </div>
+  <div class="cols">
+    <div class="card"><h3>Stack</h3><p>Unity 6, URP, OpenXR (Meta), XR Hands, XR Interaction Toolkit, AR Foundation for the room's floor.</p></div>
+    <div class="card"><h3>Data-driven spells</h3><p>Spells, elements and palettes are ScriptableObjects. Greyscale flipbooks are coloured by palette ramps, so one sprite sheet serves every colour scheme.</p></div>
+    <div class="card"><h3>Mobile budget</h3><p>About 1.5k live particles in normal play, 4k at a crescendo peak. Fake lighting and shaders instead of dynamic lights or post-processing.</p></div>
+  </div>
+  <div class="num">6</div>
+</section>
+
+<section class="s">
+  <div class="kick">Where we are</div>
+  <h2>Playable on Quest 3, in playtest polish</h2>
+  <div class="stats">
+    <div><b>33</b><span>spells built</span></div>
+    <div><b>9</b><span>gesture places, per hand plus clap</span></div>
+    <div><b>4</b><span>headset playtest rounds</span></div>
+    <div><b>5</b><span>weeks of development</span></div>
+  </div>
+  <p style="font-size:2cqw;margin-bottom:2.4cqw">Development started in mid-November 2026. The full core loop runs on the headset: the mic finds the beat from room music, casts land on the beat, and spells are swapped live from the wrist. The current phase is tuning the spell catalogue from playtest feedback and checking the newest spells on the headset.</p>
+  <img src="images/hero_mosaic.jpg" alt="Six spells in game" style="flex:1;min-height:0;width:100%;object-fit:cover;border-radius:1cqw">
+  <div class="num">7</div>
+</section>
+
+<section class="s">
+  <div class="kick">Completed</div>
+  <h2>What's done</h2>
+  <div class="cols">
+    <ul class="chk done">
+      <li>Mic tempo detection from room music, tested on Quest 3</li>
+      <li>Tap tempo fallback</li>
+      <li>Beat clock and cast quantizer</li>
+      <li>Ambient field that listens, searches and locks to the beat</li>
+    </ul>
+    <ul class="chk done">
+      <li>Hand-tracking and controller gestures: push, slam, lift, sweep, clap</li>
+      <li>Per-hand spell loadouts, nine places</li>
+      <li>Wrist menu with gesture columns and live swap mid-song</li>
+      <li>Passthrough and immersive nebula-sky modes, real floor detection</li>
+    </ul>
+    <ul class="chk done">
+      <li>33 spells built from reusable shapes</li>
+      <li>Palette system: multicolour harmonies per spell</li>
+      <li>Crescendo system: repeat casts scale up to world size</li>
+      <li>Reduced-flash safety mode</li>
+    </ul>
+  </div>
+  <div class="num">8</div>
+</section>
+
+<section class="s">
+  <div class="kick">Remaining</div>
+  <h2>What's left to launch</h2>
+  <div class="cols">
+    <div><p style="color:var(--acc);font-weight:700;margin-bottom:1cqw">In progress</p>
+    <ul class="chk wip">
+      <li>Headset check of the newest 8 spells</li>
+      <li>Playtest round 3 tuning: fuller spheres, lower density, spells further out</li>
+      <li>Density that adapts when several spells overlap</li>
+      <li>Fix one first-cast frame hitch</li>
+    </ul></div>
+    <div><p style="color:var(--soft);font-weight:700;margin-bottom:1cqw">Player experience</p>
+    <ul class="chk todo">
+      <li>Onboarding: first song, gestures, wrist menu</li>
+      <li>Settings menu and photosensitivity warning</li>
+      <li>Saved loadouts and preferences</li>
+      <li>Spell sound design that never clashes with the song</li>
+      <li>Ambient field themes</li>
+    </ul></div>
+    <div><p style="color:var(--soft);font-weight:700;margin-bottom:1cqw">Ship</p>
+    <ul class="chk todo">
+      <li>Performance profiling at 72–90 Hz on standalone Quest 3</li>
+      <li>Meta store technical requirements</li>
+      <li>Closed beta through Meta release channels</li>
+      <li>Store page art, trailer and screenshots</li>
+    </ul></div>
+  </div>
+  <div class="num">9</div>
+</section>
+
+<section class="s">
+  <div class="kick">Roadmap</div>
+  <h2>From playable build to store launch</h2>
+  <div class="road" id="road"></div>
+  <div class="legend"><span><i style="background:var(--done)"></i>Done</span><span><i style="background:var(--acc)"></i>In progress</span><span><i style="border:.2cqw solid var(--soft)"></i>Planned (target dates)</span></div>
+  <div class="num">10</div>
+</section>
+
+<section class="s">
+  <div class="kick">Risks</div>
+  <h2>Known risks and how they're handled</h2>
+  <div class="risk">
+    <b>Mic hearing the music</b><span>Tested on Quest 3: songs lock within about 4 seconds in a quiet room. Tap tempo is always available as a fallback.</span>
+    <b>Performance on a mobile GPU</b><span>Particle budget set from the start; effects use shaders and flipbooks instead of dynamic lights; spells are pooled and prewarmed.</span>
+    <b>Visual comfort</b><span>Nothing bright near the face; the camera never moves; spectacle stays far out. A reduced-flash mode is built, and a photosensitivity warning ships with the game.</span>
+    <b>Accidental casts</b><span>Gestures aimed at your face are ignored, and the wrist menu pauses one-hand casts while it's open.</span>
+  </div>
+  <div class="num">11</div>
+</section>
+
+<section class="s close">
+  <div class="kick">Unreality3D</div>
+  <h2>Music Magic</h2>
+  <p style="font-size:2.1cqw;max-width:60cqw">Every song becomes a spell show, and every gesture lands on the beat.</p>
+  <p style="margin-top:3cqw">Press kit: <a href="https://laurieannis.github.io/music-magic-presskit/">laurieannis.github.io/music-magic-presskit</a></p>
+  <div class="num">12</div>
+</section>
+
+</main>
+<script>
+{
+const spells=['FlameColumns','EmberDome','Fireball','LavaSpiral','Conflagration','Storm','Bolt','Quake','Petals','SnowComet','Butterflies','Kaleidoscope','Charms','NeonDarts','NeonStack','NeonSnap','LightColumns','LightSpiral','LightRays','HulaHoops','Sparkle','Rainbow','Fairies','GalaxyFloor','Starfall','SpaceWarp','Ribbons','Fireworks','Rain','Bubbles','BubbleBlast','Aurora','Snowfall'];
+document.getElementById('thumbs').innerHTML=spells.map(f=>`<img src="images/spells/${f}.jpg" alt="${f==='Ribbons'?'Comets':f.replace(/([a-z])([A-Z])/g,'$1 $2')}">`).join('');
+
+const months=['Nov 2026','Dec','Jan 2027','Feb','Mar','Apr','May','Jun','Jul','Aug'];
+const rows=[
+ ['Core systems','Beat clock, mic tempo, gestures',0.45,0.65,'done',''],
+ ['Spell catalogue','33 spells, wrist menu, swap',0.65,1.4,'done','Done'],
+ ['Playtest polish','Tuning, density, headset checks',1.4,3,'wip','Now'],
+ ['Player experience','Onboarding, settings, saves, sound',3,5,'todo','Feb–Mar'],
+ ['Performance and store requirements','Profiling, Meta checks',5,6,'todo','Apr'],
+ ['Closed beta','Meta release channels',6,8,'todo','May–Jun'],
+ ['Launch','Meta Horizon Store',8,9,'todo','Jul 2027'],
+ ['Post-launch content','New spells, song-file mode',9,10,'todo','Aug+']
+];
+const pct=x=>x*10+'%';
+document.getElementById('road').innerHTML=
+ `<div class="months"><div></div><div>${months.map(m=>`<span>${m}</span>`).join('')}</div></div>`+
+ rows.map(([t,s,a,b,c,l])=>`<div class="row"><span>${t}<small>${s}</small></span><div class="track"><div class="bar ${c}" style="left:${pct(a)};width:calc(${pct(b-a)} - 2px)">${l}</div></div></div>`).join('')+
+ `<div class="row" style="position:absolute;inset:0;pointer-events:none"><span></span><div style="position:relative;height:100%"><div class="today" style="left:${pct(1.58)}"><b>Today</b></div></div></div>`;
+}
+</script>
+</body>
+</html>

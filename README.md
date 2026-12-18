@@ -8,3 +8,4 @@ View it at https://laurieannis.github.io/music-magic-presskit/
 - `PressKit.md`: the same text as Markdown
 - `images/`: in-development screenshots and spell thumbnails
 - `music-magic-images.zip`: all images in one download
+- `deck.html` and `music-magic-pitch-deck.pdf`: pitch deck with development status and roadmap
