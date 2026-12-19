@@ -52,7 +52,10 @@ li{margin-bottom:.6cqw}
 .gest img{width:100%;height:100%;object-fit:cover}
 .gest figcaption{position:absolute;left:0;right:0;bottom:0;padding:1cqw;background:linear-gradient(transparent,rgba(8,4,14,.92));font-size:1.4cqw;color:var(--soft)}
 .gest figcaption b{display:block;color:var(--ink);font-size:1.9cqw;font-family:Syne,sans-serif}
-.thumbs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:.6cqw}
+.thumbs{display:grid;gap:.7cqw}
+.thumbs .g{display:grid;grid-template-columns:14cqw repeat(8,6.7cqw);gap:.6cqw;align-items:center}
+.thumbs .g span{font-family:Syne,sans-serif;font-weight:800;font-size:1.9cqw;color:var(--acc);line-height:1}
+.thumbs .g small{display:block;font:500 1.15cqw Manrope,sans-serif;color:var(--soft);margin-top:.3cqw}
 .thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:.5cqw}
 .pipe{display:flex;align-items:stretch;gap:1cqw;margin:1cqw 0 2.6cqw}
 .pipe div{flex:1;background:var(--band);border-radius:1cqw;padding:1.3cqw;font-size:1.45cqw;color:var(--soft);line-height:1.35}
@@ -106,7 +109,7 @@ li{margin-bottom:.6cqw}
     <p class="lead">Cast enormous, beat-synced spells around you with your bare hands, in time to the music you already love.</p>
     <p class="meta"><span>Platform</span> Meta Quest 3, standalone<br><span>Genre</span> Mixed reality music spellcasting<br><span>Status</span> Playable on Quest 3, in playtest polish<br><span>Target launch</span> Q4 2027<br><span>Date</span> December 2026</p>
   </div>
-  <div class="pic"><img src="images/shot_LightSpiral.jpg" alt="Light Spiral"><img src="images/shot_EmberDome.jpg" alt="Ember Dome"><img src="images/shot_Bubbles.jpg" alt="Bubbles"><img src="images/shot_NeonSnap.jpg" alt="Neon Snap"><img src="images/shot_Snowfall.jpg" alt="Snowfall"><img src="images/shot_FlameColumns.jpg" alt="Flame Columns"></div>
+  <div class="pic"><img src="images/shot_LightSpiral.jpg" alt="Light Spiral"><img src="images/shot_EmberDome.jpg" alt="Ember Dome"><img src="images/shot_Bubbles.jpg" alt="Bubbles"><img src="images/shot_LavaSpiral.jpg" alt="Lava Spiral"><img src="images/shot_Snowfall.jpg" alt="Snowfall"><img src="images/shot_FlameColumns.jpg" alt="Flame Columns"></div>
 </section>
 
 <section class="s">
@@ -153,8 +156,8 @@ li{margin-bottom:.6cqw}
 
 <section class="s">
   <div class="kick">Content</div>
-  <h2>36 spells across eight themes</h2>
-  <p style="margin-bottom:2cqw">Fire, lightning, earth and garden, neon, light and colour, fantasy, stars and sky, water. Every spell is a reusable <strong>shape</strong> (ripple, helix, dome, galaxy, burst…) plus a <strong>material</strong> (flames, petals, neon, bubbles…), so the catalogue grows quickly.</p>
+  <h2>35 spells across five gestures</h2>
+  <p style="margin-bottom:1.6cqw">The wrist menu sorts spells by the gesture that casts them; each hand picks its own. Every spell is a reusable <strong>shape</strong> (ripple, helix, dome, galaxy, burst…) plus a <strong>material</strong> (flames, petals, neon, bubbles…), so the catalogue grows quickly.</p>
   <div class="thumbs" id="thumbs"></div>
   <div class="num">5</div>
 </section>
@@ -181,7 +184,7 @@ li{margin-bottom:.6cqw}
   <div class="kick">Where we are</div>
   <h2>Playable on Quest 3, in playtest polish</h2>
   <div class="stats">
-    <div><b>36</b><span>spells built</span></div>
+    <div><b>35</b><span>spells built</span></div>
     <div><b>9</b><span>gesture places, per hand plus clap</span></div>
     <div><b>4</b><span>headset playtest rounds</span></div>
     <div><b>5</b><span>weeks of development</span></div>
@@ -208,7 +211,7 @@ li{margin-bottom:.6cqw}
       <li>Passthrough and immersive nebula-sky modes, real floor detection</li>
     </ul>
     <ul class="chk done">
-      <li>36 spells built from reusable shapes</li>
+      <li>35 spells built from reusable shapes</li>
       <li>Palette system: multicolour harmonies per spell</li>
       <li>Crescendo system: repeat casts scale up to world size</li>
       <li>Reduced-flash safety mode</li>
@@ -278,13 +281,19 @@ li{margin-bottom:.6cqw}
 </main>
 <script>
 {
-const spells=['FlameColumns','EmberDome','Fireball','LavaSpiral','Conflagration','Storm','Bolt','Quake','Petals','SnowComet','Butterflies','Kaleidoscope','Charms','NeonDarts','NeonStack','NeonSnap','LightColumns','LightSpiral','LightRays','HulaHoops','Disco','Mist','Sparkle','Constellations','Rainbow','Fairies','GalaxyFloor','Starfall','SpaceWarp','Ribbons','Fireworks','Rain','Bubbles','BubbleBlast','Aurora','Snowfall'];
-document.getElementById('thumbs').innerHTML=spells.map(f=>`<img src="images/spells/${f}.jpg" alt="${f==='Ribbons'?'Comets':f.replace(/([a-z])([A-Z])/g,'$1 $2')}">`).join('');
+const gest=[
+ ['Push','throw forward',['Fireball','Bolt','SnowComet','NeonDarts','LightRays','Constellations','SpaceWarp','BubbleBlast']],
+ ['Lift','raise both hands',['EmberDome','Petals','Charms','LightSpiral','Sparkle','Starfall','Bubbles']],
+ ['Slam','strike down',['FlameColumns','Storm','Quake','Kaleidoscope','LightColumns','Mist','GalaxyFloor','Rain']],
+ ['Sweep','arc sideways',['LavaSpiral','Butterflies','NeonStack','HulaHoops','Rainbow','Ribbons','Aurora']],
+ ['Clap','clap',['Conflagration','Storm','Disco','Fairies','Fireworks','Snowfall']]
+];
+document.getElementById('thumbs').innerHTML=gest.map(([g,d,s])=>`<div class="g"><span>${g}<small>${d}</small></span>${s.map(f=>`<img src="images/spells/${f}.jpg" alt="${f.replace(/([a-z])([A-Z])/g,'$1 $2')}">`).join('')}</div>`).join('');
 
 const months=['Nov 2026','Dec','Jan 2027','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'];
 const rows=[
  ['Core systems','Beat clock, mic tempo, gestures',0.45,0.65,'done',''],
- ['Spell catalogue','36 spells, wrist menu, swap',0.65,1.55,'done','Done'],
+ ['Spell catalogue','35 spells, wrist menu, swap',0.65,1.55,'done','Done'],
  ['Playtest polish','Tuning, density, headset checks',1.55,3,'wip','Now'],
  ['Player experience','Onboarding, settings, saves, sound',3,6,'todo','Feb–Apr'],
  ['Performance and store requirements','Profiling, Meta checks',6,8,'todo','May–Jun'],
