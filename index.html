@@ -199,7 +199,7 @@ const feats=[
 ];
 document.getElementById('featList').innerHTML=feats.map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
 
-const shots=[['NeonStack','Neon Stack'],['WristMenu','Wrist menu'],['LightSpiral','Light Spiral'],['Bubbles','Bubbles'],['EmberDome','Ember Dome'],['Starfall','Starfall'],['GalaxyFloor','Galaxy Floor'],['FlameColumns','Flame Columns'],['Snowfall','Snowfall'],['LightColumns','Light Columns'],['LavaSpiral','Lava Spiral'],['Butterflies','Butterflies'],['Charms','Charms']];
+const shots=[['WristMenu','Wrist menu'],['LightSpiral','Light Spiral'],['Bubbles','Bubbles'],['EmberDome','Ember Dome'],['Starfall','Starfall'],['GalaxyFloor','Galaxy Floor'],['FlameColumns','Flame Columns'],['Snowfall','Snowfall'],['LightColumns','Light Columns'],['LavaSpiral','Lava Spiral'],['Butterflies','Butterflies'],['Charms','Charms'],['NeonStack','Neon Stack']];
 const sc=document.getElementById('shots');
 sc.innerHTML=shots.map(([f,n])=>`<figure><img src="images/shot_${f}.jpg" alt="${f==='WristMenu'?'The wrist menu, with a spell column under each gesture':n+' spell'}" loading="lazy"><figcaption>${n}</figcaption></figure>`).join('');
 const step=d=>{const w=sc.firstElementChild.getBoundingClientRect().width+14;sc.scrollBy({left:d*w,behavior:'smooth'})};
