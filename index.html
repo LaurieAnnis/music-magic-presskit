@@ -62,6 +62,7 @@ dd em{color:var(--acc);font-style:normal;font-weight:600}
 figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .galhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 .galhead h2{margin:0}
+.vids{display:flex;gap:8px 22px;flex-wrap:wrap}
 button{font:600 15px Manrope,sans-serif;background:transparent;color:var(--ink);border:1px solid var(--soft);border-radius:99px;min-width:44px;min-height:44px;padding:0 18px;cursor:pointer}
 button:hover,button:focus-visible{border-color:var(--acc);color:var(--acc);outline:none}
 .note{font-size:14px;color:var(--soft);margin-top:10px}
@@ -112,6 +113,7 @@ footer{background:var(--deep);color:var(--soft);font-size:14px}
     <dt>Price</dt><dd>To be announced</dd>
     <dt>Status</dt><dd>Alpha, playable on Meta Quest 3</dd>
     <dt>Gameplay video</dt><dd><a href="https://youtu.be/zH4RGD8a5H0">Watch on YouTube (1:30)</a></dd>
+    <dt>360° video</dt><dd><a href="https://www.youtube.com/watch?v=gq_Dc6Pa3YA">Look around in 360° (no sound)</a></dd>
     <dt>Pitch deck</dt><dd><a href="deck.html">Development status and roadmap</a></dd>
     <dt>Website</dt><dd><a href="https://unreality3d.com">unreality3d.com</a></dd>
     <dt>Press contact</dt><dd><a href="mailto:admin@unreality3d.com">admin@unreality3d.com</a></dd>
@@ -146,7 +148,7 @@ footer{background:var(--deep);color:var(--soft);font-size:14px}
 </div></section>
 
 <section class="band gal" id="gallery"><div class="wrap">
-  <div class="galhead"><h2>Images</h2><a href="https://youtu.be/zH4RGD8a5H0" style="font-weight:700">Watch alpha gameplay (1:30)</a><div><button id="prev" aria-label="Previous image">Previous</button> <button id="next" aria-label="Next image">Next</button></div></div>
+  <div class="galhead"><h2>Images</h2><span class="vids"><a href="https://youtu.be/zH4RGD8a5H0" style="font-weight:700">Watch alpha gameplay (1:30)</a> <a href="https://www.youtube.com/watch?v=gq_Dc6Pa3YA" style="font-weight:700">360° video (no sound)</a></span><div><button id="prev" aria-label="Previous image">Previous</button> <button id="next" aria-label="Next image">Next</button></div></div>
   <div class="scroller" id="shots" tabindex="0" aria-label="Screenshots"></div>
   <p class="note">Captured from the game in development, in full immersion mode. Not final. <a href="music-magic-images.zip">Download all images (zip)</a> · <a href="PressKit.md">Press kit text (Markdown)</a></p>
 </div></section>
@@ -195,9 +197,9 @@ const feats=[
 ];
 document.getElementById('featList').innerHTML=feats.map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
 
-const shots=[['NeonStack','Neon Stack'],['LightSpiral','Light Spiral'],['Bubbles','Bubbles'],['EmberDome','Ember Dome'],['Starfall','Starfall'],['GalaxyFloor','Galaxy Floor'],['FlameColumns','Flame Columns'],['Snowfall','Snowfall'],['LightColumns','Light Columns'],['LavaSpiral','Lava Spiral'],['Butterflies','Butterflies'],['Charms','Charms']];
+const shots=[['NeonStack','Neon Stack'],['WristMenu','Wrist menu'],['LightSpiral','Light Spiral'],['Bubbles','Bubbles'],['EmberDome','Ember Dome'],['Starfall','Starfall'],['GalaxyFloor','Galaxy Floor'],['FlameColumns','Flame Columns'],['Snowfall','Snowfall'],['LightColumns','Light Columns'],['LavaSpiral','Lava Spiral'],['Butterflies','Butterflies'],['Charms','Charms']];
 const sc=document.getElementById('shots');
-sc.innerHTML=shots.map(([f,n])=>`<figure><img src="images/shot_${f}.jpg" alt="${n} spell" loading="lazy"><figcaption>${n}</figcaption></figure>`).join('');
+sc.innerHTML=shots.map(([f,n])=>`<figure><img src="images/shot_${f}.jpg" alt="${f==='WristMenu'?'The wrist menu, with a spell column under each gesture':n+' spell'}" loading="lazy"><figcaption>${n}</figcaption></figure>`).join('');
 const step=d=>{const w=sc.firstElementChild.getBoundingClientRect().width+14;sc.scrollBy({left:d*w,behavior:'smooth'})};
 document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));

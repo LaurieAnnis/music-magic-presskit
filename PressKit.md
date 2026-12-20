@@ -19,6 +19,7 @@
 | Price | To be announced |
 | Status | Alpha, playable on Meta Quest 3 |
 | Gameplay video | https://youtu.be/zH4RGD8a5H0 |
+| 360° video | https://www.youtube.com/watch?v=gq_Dc6Pa3YA (no sound) |
 | Pitch deck | https://laurieannis.github.io/music-magic-presskit/deck.html |
 | Website | https://unreality3d.com |
 | Press contact | admin@unreality3d.com |
@@ -79,6 +80,7 @@ All images in `images/` are captured from the game in development (full immersio
 | File | Shows |
 |---|---|
 | `hero_mosaic.jpg` | Neon Stack, Light Spiral, Bubbles, Flame Columns, Starfall, Galaxy Floor |
+| `shot_WristMenu.jpg` | The wrist menu: one column of spells under each gesture |
 | `shot_*.jpg` | One spell each, named in the file |
 | `spells/*.jpg` | One square thumbnail per spell |
 
