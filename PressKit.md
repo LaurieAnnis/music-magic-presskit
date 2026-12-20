@@ -19,7 +19,7 @@
 | Price | To be announced |
 | Status | Alpha, playable on Meta Quest 3 |
 | Gameplay video | https://youtu.be/zH4RGD8a5H0 |
-| 360° video | https://www.youtube.com/watch?v=gq_Dc6Pa3YA (no sound) |
+| 360° video | https://www.youtube.com/watch?v=gq_Dc6Pa3YA (1:30, no sound) |
 | Pitch deck | https://laurieannis.github.io/music-magic-presskit/deck.html |
 | Website | https://unreality3d.com |
 | Press contact | admin@unreality3d.com |
