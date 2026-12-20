@@ -61,7 +61,7 @@ Effects are designed for VR first. You stand at the eye of a titanic storm, and 
 
 | Gesture | Spells |
 |---|---|
-| Push (throw forward) | Fireball, Bolt, Snow Comet, Neon Darts, Light Rays, Constellations, Space Warp, Bubble Blast |
+| Push (throw forward) | Fireball, Bolt, Ice Comet, Neon Darts, Light Rays, Constellations, Space Warp, Bubble Blast |
 | Lift (raise both hands) | Ember Dome, Petals, Charms, Light Spiral, Sparkle, Starfall, Bubbles |
 | Slam (strike down) | Flame Columns, Storm, Quake, Kaleidoscope, Light Columns, Mist, Galaxy Floor, Rain |
 | Sweep (arc sideways) | Lava Spiral, Butterflies, Neon Stack, Hula Hoops, Rainbow, Ribbons, Aurora |
