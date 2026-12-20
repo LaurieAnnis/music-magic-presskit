@@ -33,6 +33,8 @@ nav .wrap{display:flex;gap:22px;align-items:center;padding:12px max(5vw,16px);ov
 nav b{font-family:Syne,sans-serif;font-size:18px;margin-right:auto}
 nav a{color:var(--soft);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
 nav a:hover,nav a:focus-visible{color:var(--acc)}
+nav .wrap>*{flex:none}
+@media (max-width:760px){nav .wrap{gap:18px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);scrollbar-width:none}nav .wrap::-webkit-scrollbar{display:none}}
 .hero{background:var(--deep);padding-bottom:0}
 .hero .lead{font-size:clamp(19px,2.2vw,24px);color:var(--soft);max-width:36ch;margin:18px 0 22px}
 .hero .by{font-weight:700;color:var(--acc);margin-bottom:14px}
