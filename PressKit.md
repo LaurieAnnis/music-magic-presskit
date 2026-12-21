@@ -77,7 +77,7 @@ All images in `images/` are captured from the game in development (full immersio
 
 | File | Shows |
 |---|---|
-| `hero_mosaic.jpg` | Storm, Rainbow and Starfall, Light Spiral and Butterflies, Aurora, Neon and Rainbow, Storm over rainbows |
+| `hero_mosaic.jpg` | Storm, Rainbow and Starfall, Light Spiral and Butterflies, Flame Columns, Aurora, Bubbles |
 | `shot_WristMenu.jpg` | The wrist menu: one column of spells under each gesture |
 | `shot_*.jpg` | One spell each, named in the file |
 | `spells/*.jpg` | One square thumbnail per spell |
