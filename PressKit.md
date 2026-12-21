@@ -14,7 +14,7 @@
 | Input | Hand tracking first; Touch controllers supported |
 | Modes | Mixed reality (passthrough) by default; optional full immersion under a nebula sky |
 | Music | Your own music. The headset's microphone listens to whatever is playing in the room and finds the tempo; tap tempo is always available as a fallback |
-| Spells | 35 spells, cast with five gestures: push, lift, slam, sweep and clap |
+| Spells | 36 spells, cast with five gestures: push, lift, slam, sweep and clap |
 | Release date | Target: Q4 2027 |
 | Price | To be announced |
 | Status | Alpha, playable on Meta Quest 3 |
@@ -48,7 +48,7 @@ Effects are designed for VR first. You stand at the eye of a titanic storm, and 
 
 - **Your music, any source.** The headset listens through its microphone, so it works with whatever you play in the room. Tap tempo is always there as a fallback.
 - **No beat is ever missed.** Every cast is re-timed to the music, so every gesture lands.
-- **35 spells, sorted on your wrist by the gesture that casts them.** Fireworks, Aurora, Constellations, Disco, Galaxy Floor, Kaleidoscope, Storm, Petals and more.
+- **36 spells, sorted on your wrist by the gesture that casts them.** Fireworks, Aurora, Constellations, Disco, Galaxy Floor, Kaleidoscope, Storm, Petals and more.
 - **Five gestures, nine places.** Push, slam, lift and sweep on each hand, plus a two-handed clap. Put any suitable spell on any place.
 - **Crescendos.** Repeat a gesture and the spell builds, from a gentle ripple to a world-scale finale.
 - **Eye of the storm.** Effects grow larger and brighter the further they travel, wrapping around you out to the horizon and below ground, without glaring in your eyes.
@@ -61,13 +61,11 @@ Effects are designed for VR first. You stand at the eye of a titanic storm, and 
 
 | Gesture | Spells |
 |---|---|
-| Push (throw forward) | Fireball, Bolt, Ice Comet, Neon Darts, Light Rays, Constellations, Space Warp, Bubble Blast |
+| Push (throw forward) | Fireball, Bolt, Ice Comet, Neon Darts, Light Rays, Constellations, Space Warp |
 | Lift (raise both hands) | Ember Dome, Petals, Charms, Light Spiral, Sparkle, Starfall, Bubbles |
-| Slam (strike down) | Flame Columns, Storm, Quake, Kaleidoscope, Light Columns, Mist, Galaxy Floor, Rain |
+| Slam (strike down) | Flame Columns, Quake, Kaleidoscope, Light Columns, Mist, Galaxy Floor, Spiral Cloud, Rain |
 | Sweep (arc sideways) | Lava Spiral, Butterflies, Neon Stack, Hula Hoops, Rainbow, Ribbons, Aurora |
-| Clap | Conflagration, Storm, Disco, Fairies, Fireworks, Snowfall |
-
-Storm is cast with either Slam or Clap.
+| Clap | Conflagration, Storm, Disco, Fairies, Fireworks, Bubble Blast, Snowfall |
 
 ## Health and safety
 
@@ -79,7 +77,7 @@ All images in `images/` are captured from the game in development (full immersio
 
 | File | Shows |
 |---|---|
-| `hero_mosaic.jpg` | Neon Stack, Light Spiral, Bubbles, Flame Columns, Starfall, Galaxy Floor |
+| `hero_mosaic.jpg` | Storm, Rainbow and Starfall, Light Spiral and Butterflies, Aurora, Neon and Rainbow, Storm over rainbows |
 | `shot_WristMenu.jpg` | The wrist menu: one column of spells under each gesture |
 | `shot_*.jpg` | One spell each, named in the file |
 | `spells/*.jpg` | One square thumbnail per spell |

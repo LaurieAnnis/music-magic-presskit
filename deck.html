@@ -156,7 +156,7 @@ li{margin-bottom:.6cqw}
 
 <section class="s">
   <div class="kick">Content</div>
-  <h2>35 spells across five gestures</h2>
+  <h2>36 spells across five gestures</h2>
   <p style="margin-bottom:1.6cqw">The wrist menu sorts spells by the gesture that casts them; each hand picks its own. Every spell is a reusable <strong>shape</strong> (ripple, helix, dome, galaxy, burst…) plus a <strong>material</strong> (flames, petals, neon, bubbles…), so the catalogue grows quickly.</p>
   <div class="thumbs" id="thumbs"></div>
   <div class="num">5</div>
@@ -184,7 +184,7 @@ li{margin-bottom:.6cqw}
   <div class="kick">Where we are</div>
   <h2>Playable on Quest 3, in playtest polish</h2>
   <div class="stats">
-    <div><b>35</b><span>spells built</span></div>
+    <div><b>36</b><span>spells built</span></div>
     <div><b>9</b><span>gesture places, per hand plus clap</span></div>
     <div><b>4</b><span>headset playtest rounds</span></div>
     <div><b>5</b><span>weeks of development</span></div>
@@ -211,7 +211,7 @@ li{margin-bottom:.6cqw}
       <li>Passthrough and immersive nebula-sky modes, real floor detection</li>
     </ul>
     <ul class="chk done">
-      <li>35 spells built from reusable shapes</li>
+      <li>36 spells built from reusable shapes</li>
       <li>Palette system: multicolour harmonies per spell</li>
       <li>Crescendo system: repeat casts scale up to world size</li>
       <li>Reduced-flash safety mode</li>
@@ -283,18 +283,18 @@ li{margin-bottom:.6cqw}
 <script>
 {
 const gest=[
- ['Push','throw forward',['Fireball','Bolt','IceComet','NeonDarts','LightRays','Constellations','SpaceWarp','BubbleBlast']],
+ ['Push','throw forward',['Fireball','Bolt','IceComet','NeonDarts','LightRays','Constellations','SpaceWarp']],
  ['Lift','raise both hands',['EmberDome','Petals','Charms','LightSpiral','Sparkle','Starfall','Bubbles']],
- ['Slam','strike down',['FlameColumns','Storm','Quake','Kaleidoscope','LightColumns','Mist','GalaxyFloor','Rain']],
+ ['Slam','strike down',['FlameColumns','Quake','Kaleidoscope','LightColumns','Mist','GalaxyFloor','SpiralCloud','Rain']],
  ['Sweep','arc sideways',['LavaSpiral','Butterflies','NeonStack','HulaHoops','Rainbow','Ribbons','Aurora']],
- ['Clap','clap',['Conflagration','Storm','Disco','Fairies','Fireworks','Snowfall']]
+ ['Clap','clap',['Conflagration','Storm','Disco','Fairies','Fireworks','BubbleBlast','Snowfall']]
 ];
 document.getElementById('thumbs').innerHTML=gest.map(([g,d,s])=>`<div class="g"><span>${g}<small>${d}</small></span>${s.map(f=>`<img src="images/spells/${f}.jpg" alt="${f.replace(/([a-z])([A-Z])/g,'$1 $2')}">`).join('')}</div>`).join('');
 
 const months=['Nov 2026','Dec','Jan 2027','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'];
 const rows=[
  ['Core systems','Beat clock, mic tempo, gestures',0.45,0.65,'done',''],
- ['Spell catalogue','35 spells, wrist menu, swap',0.65,1.55,'done','Done'],
+ ['Spell catalogue','36 spells, wrist menu, swap',0.65,1.55,'done','Done'],
  ['Playtest polish','Tuning, density, headset checks',1.55,3,'wip','Now'],
  ['Player experience','Onboarding, settings, saves, sound',3,6,'todo','Feb–Apr'],
  ['Performance and store requirements','Profiling, Meta checks',6,8,'todo','May–Jun'],

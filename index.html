@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Music Magic press kit</title>
-<meta name="claude:search" content="Press kit for Music Magic, a mixed reality music spellcasting game for Meta Quest 3 by Unreality3D. Fact sheet, descriptions, key features, a gallery of in-development screenshots and a catalogue of 35 spells. Dark night-sky page with glowing effect imagery, like an indie game presskit.">
+<meta name="claude:search" content="Press kit for Music Magic, a mixed reality music spellcasting game for Meta Quest 3 by Unreality3D. Fact sheet, descriptions, key features, a gallery of in-development screenshots and a catalogue of 36 spells. Dark night-sky page with glowing effect imagery, like an indie game presskit.">
 <meta name="description" content="Press kit for Music Magic, a mixed reality music spellcasting game for Meta Quest 3 by Unreality3D.">
 <meta property="og:title" content="Music Magic press kit">
 <meta property="og:description" content="Cast enormous, beat-synced spells around you with your bare hands, in time to the music you already love. Meta Quest 3, by Unreality3D.">
@@ -92,7 +92,7 @@ footer{background:var(--deep);color:var(--soft);font-size:14px}
   <h1>Music Magic</h1>
   <p class="lead">Cast enormous, beat-synced spells around you with your bare hands, in time to the music you already love.</p>
   <div class="tags"><span>Meta Quest 3</span><span>Mixed reality</span><span>Hand tracking</span><span>Your own music</span><span>No score, no fail</span></div>
-  <figure><img src="images/hero_mosaic.jpg" alt="Six Music Magic spells: Neon Stack, Light Spiral, Bubbles, Flame Columns, Starfall and Galaxy Floor"></figure>
+  <figure><img src="images/hero_mosaic.jpg" alt="Music Magic spells under a nebula sky, including Storm, Aurora, Rainbow, Starfall, Light Spiral, Butterflies and neon light"></figure>
 </div></header>
 
 <section class="band facts" id="facts"><div class="wrap grid2">
@@ -110,7 +110,7 @@ footer{background:var(--deep);color:var(--soft);font-size:14px}
     <dt>Input</dt><dd>Hand tracking first; Touch controllers supported</dd>
     <dt>Modes</dt><dd>Mixed reality (passthrough) or full immersion under a nebula sky</dd>
     <dt>Music</dt><dd>Your own music, heard through the headset microphone; tap tempo fallback</dd>
-    <dt>Spells</dt><dd>35, cast with push, lift, slam, sweep and clap</dd>
+    <dt>Spells</dt><dd>36, cast with push, lift, slam, sweep and clap</dd>
     <dt>Release date</dt><dd>Target: Q4 2027</dd>
     <dt>Price</dt><dd>To be announced</dd>
     <dt>Status</dt><dd>Alpha, playable on Meta Quest 3</dd>
@@ -156,8 +156,8 @@ footer{background:var(--deep);color:var(--soft);font-size:14px}
 </div></section>
 
 <section class="band spells" id="spells"><div class="wrap">
-  <h2>35 spells, by gesture</h2>
-  <p class="intro">The wrist menu sorts every spell by the gesture that casts it. Storm answers to both Slam and Clap.</p>
+  <h2>36 spells, by gesture</h2>
+  <p class="intro">The wrist menu sorts every spell by the gesture that casts it.</p>
   <div id="themes"></div>
 </div></section>
 
@@ -189,7 +189,7 @@ footer{background:var(--deep);color:var(--soft);font-size:14px}
 const feats=[
  ['Your music, any source','The headset listens through its microphone, so it works with whatever you play in the room. Tap tempo is always there as a fallback.'],
  ['No beat is ever missed','Every cast is re-timed to the music, so every gesture lands.'],
- ['35 spells','Sorted on your wrist by the gesture that casts them: Fireworks, Aurora, Constellations, Disco, Galaxy Floor, Kaleidoscope, Storm, Petals and more.'],
+ ['36 spells','Sorted on your wrist by the gesture that casts them: Fireworks, Aurora, Constellations, Disco, Galaxy Floor, Kaleidoscope, Storm, Petals and more.'],
  ['Five gestures, nine places','Push, slam, lift and sweep on each hand, plus a two-handed clap. Swap spells mid-song from your wrist.'],
  ['Crescendos','Repeat a gesture and the spell builds, from a gentle ripple to a world-scale finale.'],
  ['Eye of the storm','Effects grow larger and brighter the further they travel, wrapping around you out to the horizon and below ground, without glaring in your eyes.'],
@@ -208,11 +208,11 @@ document.getElementById('next').addEventListener('click',()=>step(1));
 sc.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){step(1);e.preventDefault()}if(e.key==='ArrowLeft'){step(-1);e.preventDefault()}});
 
 const themes=[
- ['Push','throw forward',['Fireball','Bolt','IceComet','NeonDarts','LightRays','Constellations','SpaceWarp','BubbleBlast']],
+ ['Push','throw forward',['Fireball','Bolt','IceComet','NeonDarts','LightRays','Constellations','SpaceWarp']],
  ['Lift','raise both hands',['EmberDome','Petals','Charms','LightSpiral','Sparkle','Starfall','Bubbles']],
- ['Slam','strike down',['FlameColumns','Storm','Quake','Kaleidoscope','LightColumns','Mist','GalaxyFloor','Rain']],
+ ['Slam','strike down',['FlameColumns','Quake','Kaleidoscope','LightColumns','Mist','GalaxyFloor','SpiralCloud','Rain']],
  ['Sweep','arc sideways',['LavaSpiral','Butterflies','NeonStack','HulaHoops','Rainbow','Ribbons','Aurora']],
- ['Clap','clap',['Conflagration','Storm','Disco','Fairies','Fireworks','Snowfall']]
+ ['Clap','clap',['Conflagration','Storm','Disco','Fairies','Fireworks','BubbleBlast','Snowfall']]
 ];
 const label=f=>f.replace(/([a-z])([A-Z])/g,'$1 $2');
 document.getElementById('themes').innerHTML=themes.map(([t,d,s])=>`<div class="theme"><h3>${t} <small>${d}</small></h3><div class="cards">${s.map(f=>`<figure><img src="images/spells/${f}.jpg" alt="${label(f)}"><figcaption>${label(f)}</figcaption></figure>`).join('')}</div></div>`).join('');
